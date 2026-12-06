@@ -56,16 +56,15 @@ def show_average():
 
 def main():
     while True:
-        print("\n===== SUIVI DES DEPENSES =====")
-        print("1. Ajouter une depense")
-        print("2. Afficher les depenses")
-        print("3. Afficher le total")
-        print("4. Quitter")
-        HEAD
-        print("5. Show average")
+        print("\n===== SMART EXPENSE TRACKER =====")
+        print("1. Add an expense")
+        print("2. View expenses")
+        print("3. Show total")
+        print("4. Exit")
         print("5. Delete an expense")
-        main
-        choice = input("Votre choix : ")
+        print("6. Show average")
+
+        choice = input("Choose an option: ")
         if choice == "1":
             add_expense()
         elif choice == "2":
@@ -73,20 +72,14 @@ def main():
         elif choice == "3":
             show_total()
         elif choice == "4":
-            print("Au revoir !")
+            print("Goodbye!")
             break
         elif choice == "5":
-            HEAD
-            show_average()
-
             delete_expense()
-            main
+        elif choice == "6":
+            show_average()
         else:
-            print("Choix invalide.")
-
-
-if name == "main":
-    main()
+            print("Invalid option.")
 
 
 if __name__ == "__main__":
